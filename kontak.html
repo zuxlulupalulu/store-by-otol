@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | Profil Kelompok</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html">Kelompok<span>Kami</span></a><button
+            class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+        <nav class="nav"><a href="index.html">Home</a><a href="profil.html">Biodata</a><a href="tentang.html">Tentang
+                Kami</a><a href="galeri.html">Moto Hidup</a><a class="active" href="kontak.html">Kontak</a></nav>
+    </header>
+    <main class="page">
+        <section class="page-intro">
+            <p class="eyebrow">HUBUNGI KAMI</p>
+            <h1>Kontak</h1>
+            <p>Kirim pesan melalui formulir berikut.</p>
+        </section>
+        <div class="contact-layout">
+            <div class="card">
+                <div class="card-icon">✉️</div>
+                <h2>Hubungi Kelompok</h2>
+                <p>Anggota kelompok:</p>
+                <p><b>Wawan Stiyawan</b><br><b>Muhammad Iqbal</b></p>
+                <p class="hint">Informasi email atau nomor kontak dapat ditambahkan nanti.</p>
+            </div>
+            <form class="card contact-form" action="api/proses.php" method="POST"><label for="nama">Nama</label><input
+                    id="nama" name="nama" required maxlength="80" placeholder="Nama kamu"><label
+                    for="email">Email</label><input id="email" name="email" type="email" required maxlength="120"
+                    placeholder="nama@email.com"><label for="pesan">Pesan</label><textarea id="pesan" name="pesan"
+                    rows="5" required maxlength="2000" placeholder="Tulis pesan..."></textarea><button class="button"
+                    type="submit">Kirim Pesan</button>
+                <p class="hint">Formulir diproses menggunakan PHP.</p>
+            </form>
+        </div>
+    </main>
+    <footer class="footer">© <span data-year></span> Wawan Stiyawan &amp; Muhammad Iqbal</footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

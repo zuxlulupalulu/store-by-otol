@@ -1,0 +1,522 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+    --green: #16845b;
+    --dark: #123d2e;
+    --mint: #eaf7f0;
+    --text: #24352e;
+    --muted: #718078;
+    --shadow: 0 18px 50px rgba(19, 70, 49, .09)
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fbfdfb;
+    line-height: 1.7
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+.site-header {
+    height: 76px;
+    padding: 0 max(6%, calc((100% - 1120px)/2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    box-shadow: 0 3px 20px rgba(20, 60, 40, .05);
+    position: sticky;
+    top: 0;
+    z-index: 5
+}
+
+.brand {
+    font: 800 1.4rem 'Plus Jakarta Sans';
+    color: var(--dark)
+}
+
+.brand span,
+.hero h1 span {
+    color: var(--green)
+}
+
+.nav {
+    display: flex;
+    gap: 26px
+}
+
+.nav a {
+    font-weight: 600;
+    color: #65736b
+}
+
+.nav a:hover,
+.nav a.active {
+    color: var(--green)
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: var(--mint);
+    border-radius: 9px;
+    padding: 8px 12px;
+    font-size: 1.2rem
+}
+
+.hero {
+    max-width: 1120px;
+    margin: auto;
+    padding: 75px 24px 85px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    min-height: 470px
+}
+
+.eyebrow {
+    letter-spacing: 2px;
+    font-size: .75rem;
+    font-weight: 700;
+    color: var(--green)
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.25;
+    color: var(--dark)
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    margin: 12px 0
+}
+
+.hero-content>p:not(.eyebrow) {
+    color: var(--muted)
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 10px;
+    background: var(--green);
+    color: white;
+    padding: 12px 21px;
+    font: 700 .95rem 'DM Sans';
+    cursor: pointer;
+    margin-top: 12px
+}
+
+.button:hover {
+    background: var(--dark)
+}
+
+.members-preview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px
+}
+
+.member-card {
+    background: white;
+    border: 1px solid #edf3ee;
+    box-shadow: var(--shadow);
+    padding: 25px 12px;
+    border-radius: 20px;
+    text-align: center
+}
+
+.member-card h2 {
+    font-size: 1.05rem;
+    margin: 14px 0 2px
+}
+
+.member-card p {
+    font-size: .88rem;
+    color: var(--muted);
+    margin: 0
+}
+
+/* FOTO PROFIL ANGGOTA */
+.member-photo {
+    width: 116px;
+    height: 116px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto;
+    border: 7px solid #e3f4e9;
+}
+
+.member-card:nth-child(2) .member-photo {
+    border-color: #e6f1f8;
+}
+
+.initial-avatar {
+    width: 116px;
+    height: 116px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #16845b, #65bd91);
+    color: white;
+    font: 800 2.2rem 'Plus Jakarta Sans';
+    border: 7px solid #e3f4e9
+}
+
+.initial-avatar.second {
+    background: linear-gradient(135deg, #275c83, #72a9c9);
+    border-color: #e6f1f8
+}
+
+.section,
+.page {
+    max-width: 1120px;
+    margin: auto;
+    padding: 60px 24px
+}
+
+.section-heading,
+.page-intro {
+    text-align: center;
+    max-width: 660px;
+    margin: 0 auto 35px
+}
+
+.section-heading h2,
+.page-intro h1 {
+    font-size: 2.2rem;
+    margin: 8px 0
+}
+
+.section-heading p,
+.page-intro p {
+    color: var(--muted)
+}
+
+.cards,
+.bio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px
+}
+
+.card {
+    background: white;
+    padding: 26px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    border: 1px solid #edf3ee
+}
+
+.card h2,
+.card h3 {
+    margin: 12px 0
+}
+
+.card p {
+    color: var(--muted)
+}
+
+.card a {
+    color: var(--green);
+    font-weight: 700
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--mint);
+    border-radius: 14px;
+    font-size: 1.4rem
+}
+
+.footer {
+    text-align: center;
+    padding: 26px;
+    color: #829087;
+    background: #f1f8f3;
+    font-size: .9rem
+}
+
+.bio-grid {
+    grid-template-columns: 1fr 1fr;
+    max-width: 900px;
+    margin: auto
+}
+
+.bio-card {
+    text-align: center
+}
+
+.bio-card h2 {
+    margin: 14px 0 20px
+}
+
+.info-row {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    text-align: left;
+    padding: 10px 0;
+    border-top: 1px solid #edf2ee;
+    gap: 8px
+}
+
+.info-row b {
+    color: var(--dark)
+}
+
+.about-card {
+    max-width: 850px;
+    margin: auto
+}
+
+.about-card h2 {
+    margin-top: 24px
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px
+}
+
+.gallery-item {
+    height: 190px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--dark);
+    background: linear-gradient(135deg, #e4f5e9, #b9e5c9)
+}
+
+.gallery-item:nth-child(2) {
+    background: linear-gradient(135deg, #eff7df, #d6edb9)
+}
+
+.gallery-item:nth-child(3) {
+    background: linear-gradient(135deg, #e1f2ee, #b5ddd0)
+}
+
+.gallery-item span {
+    font-size: 2.7rem
+}
+
+.hint {
+    font-size: .85rem;
+    color: var(--muted)
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 24px;
+    max-width: 900px;
+    margin: auto
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px
+}
+
+.contact-form label {
+    font-weight: 700;
+    color: var(--dark)
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce8df;
+    border-radius: 10px;
+    font: inherit;
+    background: #fcfefc
+}
+
+.contact-form .button {
+    align-self: flex-start
+}
+
+/* =====================================
+   MOTO HIDUP - LAYOUT SIMETRIS
+===================================== */
+
+.page > .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+.page > .cards > .card {
+    width: 100%;
+    min-height: 260px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.page > .cards > .card h2 {
+    margin: 14px 0 8px;
+}
+
+.page > .cards > .card p {
+    margin: 8px 0 0;
+    line-height: 1.8;
+}
+
+.page > .about-card {
+    width: 100%;
+    max-width: 850px;
+    min-height: 165px;
+    margin: 24px auto 0;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.page > .about-card h2 {
+    margin: 0 0 10px;
+}
+
+.page > .about-card p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+.page > .hint {
+    max-width: 850px;
+    margin: 14px auto 0;
+    text-align: center;
+}
+
+/* =====================================
+   RESPONSIVE TABLET DAN HP
+===================================== */
+
+@media(max-width:760px) {
+    .site-header {
+        height: 68px;
+        padding: 0 18px
+    }
+
+    .menu-toggle {
+        display: block
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 18px;
+        flex-direction: column;
+        gap: 14px;
+        box-shadow: var(--shadow)
+    }
+
+    .nav.open {
+        display: flex
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 50px
+    }
+
+    .members-preview {
+        max-width: 500px;
+        width: 100%;
+        margin: auto
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .bio-grid,
+    .contact-layout {
+        grid-template-columns: 1fr
+    }
+
+    .gallery {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .info-row {
+        grid-template-columns: 1fr;
+        gap: 1px
+    }
+}
+
+@media(max-width:600px) {
+    .page > .cards {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+
+    .page > .cards > .card {
+        min-height: auto;
+    }
+
+    .page > .about-card {
+        min-height: auto;
+        padding: 25px;
+    }
+}
+
+@media(max-width:480px) {
+
+    .members-preview,
+    .cards,
+    .gallery {
+        grid-template-columns: 1fr
+    }
+
+    .member-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .initial-avatar {
+        width: 100px;
+        height: 100px
+    }
+
+    .section,
+    .page {
+        padding: 42px 18px
+    }
+}
